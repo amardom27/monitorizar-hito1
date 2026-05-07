@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 2s # Tiempo entre cada recolección de datos
+
+scrape_configs:
+  - job_name: 'node_exporter' # Nombre de la tarea
+    static_configs:
+      - targets: ['node-exporter:9100'] # Apuntamos al contenedor de Node Exporter
