@@ -13,7 +13,7 @@ Para que la comunicación sea efectiva, el archivo `prometheus.yml` define un `j
 Una vez que el sistema está operativo, la extracción de información se realiza mediante el lenguaje PromQL. Para este hito, se han definido tres métricas esenciales que permiten diagnosticar la salud del nodo:
 
 *   **Carga de CPU (`node_load1`):** Representa el número medio de procesos que están en ejecución o esperando ser ejecutados durante el último minuto. Es el indicador principal para detectar saturación en el procesador.
-*   **Memoria RAM Disponible (`node_memory_MemAvailable_bytes`):** Esta métrica indica la cantidad de memoria física que puede ser utilizada inmediatamente sin entrar en procesos de intercambio (swapping), proporcionando una visión real de la capacidad libre.
+*   **Memoria RAM Activa (`node_memory_Active_bytes`):** Esta métrica indica la cantidad de memoria que está siendo utilizada activamente por el sistema y los procesos en ejecución, reflejando la carga real de uso de RAM en el sistema.
 *   **Espacio en Disco (`node_filesystem_avail_bytes`):** Muestra el almacenamiento restante en el sistema de archivos. Generalmente se filtra por el punto de montaje raíz para observar el disco principal.
 
 ## 3. Visualización y Análisis de Gráficos

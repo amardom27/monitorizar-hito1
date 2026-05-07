@@ -1,6 +1,18 @@
 services:
+
+  # App para generar estadísticas
+  app_php:
+    image: php:8.2-cli-alpine
+    container_name: app_php
+    working_dir: /app
+    volumes:
+      - ./app:/app
+    ports:
+      - "8080:8080"
+    command: sh -c "php loop.php & php -S 0.0.0.0:8080"
+
   # El que recolecta los datos (Métricas)
-  node-exporter:
+  node_exporter:
     image: prom/node-exporter:latest
     ports:
       - "9100:9100"
